@@ -40,3 +40,21 @@ a:hover {
 h1, h2, h3 {
     font: inherit;
 }
+
+.container {
+    max-width: 1280px;
+    padding-inline: 32px;
+    margin-inline: auto;
+}
+
+/* 
+    Utility-first: conceito em que criamos uma classe no css para ser responsável apenas por uma única característica, 
+    como por exemplo no caso abaixo, a classe tem o único intuito de aplicar o GRID
+*/
+.grid {
+    display: grid;
+}
+
+.grid-flow-col {
+    grid-auto-flow: column;
+}
