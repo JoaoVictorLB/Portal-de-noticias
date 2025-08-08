@@ -1,0 +1,19 @@
+/* 
+    Utility-first: conceito em que criamos uma classe no css para ser responsável apenas por uma única característica, 
+    como por exemplo no caso abaixo, a classe tem o único intuito de aplicar o GRID
+*/
+.grid {
+    display: grid;
+}
+
+.grid-flow-col {
+    grid-auto-flow: column;
+}
+
+.grid-cols-2 {
+    grid-template-columns: 1fr 1fr;
+}
+
+.gap-16 {
+    gap: 16px;
+}
